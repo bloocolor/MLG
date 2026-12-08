@@ -53,5 +53,7 @@ public class MLG {
         System.out.println("And after what happened, he's meeting with " + noun1);
 
         input.close();
+
+        //If you see some lacking, please tell me so that I can improve myself. Thank you - bloo
     }
 }
